@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 Disallow: /discord.html
-Disallow: /archived/index.html
+Disallow: /archived/
 Disallow: /BingSiteAuth.xml
 Disallow: /.well-known/
 

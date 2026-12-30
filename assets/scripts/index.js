@@ -10,13 +10,14 @@
     ["Lucachinou, accueil", "Lucachinou, home"],
     ["Choisir la langue", "Choose a language"],
     ["Salut, moi c’est", "Hi, I’m"],
-    ["Des données a l'idée. De l'idée au code.", "From data to ideas. From ideas to code."],
+    ["Axé sur l’ingénierie IA.", "Focusing on AI Engineering."],
     ["Voir mes projets", "View my projects"],
     ["Illustration graphique aux couleurs jaune et orange", "Graphic illustration in yellow and orange"],
     ["Faire défiler jusqu’aux projets", "Scroll to projects"],
     ["Faire défiler", "Scroll down"],
     ["Mes projets", "My projects"],
     ["Bêta", "Beta"],
+    ["Le code source de l’assistant IA actuellement sur mon portfolio.", "The source code of the AI assistant currently on my portfolio."],
     [
       "Un tableau de bord web pour gérer des serveurs Minecraft : démarrage, arrêt, redémarrage et consultation des logs en direct.",
       "A web dashboard for managing Minecraft servers: start, stop, restart and view live logs."
@@ -35,8 +36,8 @@
     ["Outils système et performance.", "System tools and performance."],
   ]);
 
-  translations.set("Photo de profil de Lucachinou", "Lucachinou’s profile picture");
   translations.set("Articles (bientôt)", "Articles (coming soon)");
+  translations.set("Photo de profil de Lucachinou", "Lucachinou’s profile picture");
   translations.set("Bientôt", "Soon");
   translations.set("Rejoindre mon serveur", "Join my server");
 
@@ -241,10 +242,7 @@
 
 (() => {
   // Passe à true quand le backend est prêt
-  const AI_ENABLED = true;
-  // TODO: remplacer par l'URL HTTPS une fois le serveur configuré
-  const API_URL = "http://82.65.203.208/api/models/chat";
-  const REQUEST_TIMEOUT = 60000;
+  const AI_ENABLED = false;
 
   const launcher = document.getElementById("aiLauncher");
   const dialog = document.getElementById("aiDialog");
@@ -265,9 +263,7 @@
       stack: "What's your stack?",
       soon: "Soon",
       soonLabel: "Assistant (coming soon)",
-      soonMessage: "The assistant is coming soon.",
-      thinking: "Thinking…",
-      error: "Sorry, the assistant is unavailable right now. Please try again later."
+      soonMessage: "The assistant is coming soon."
     },
     fr: {
       open: "Poser une question",
@@ -279,9 +275,7 @@
       stack: "Tu codes avec quoi ?",
       soon: "Bientôt",
       soonLabel: "Assistant (bientôt)",
-      soonMessage: "L’assistant arrive bientôt.",
-      thinking: "Réflexion…",
-      error: "Désolé, l’assistant est indisponible pour le moment. Réessaie plus tard."
+      soonMessage: "L’assistant arrive bientôt."
     }
   };
 
@@ -352,72 +346,12 @@
     return message;
   }
 
-  // Conversation history sent to the API: [{ role: "user" | "assistant", content }]
-  const history = [];
-  let pending = false;
-  const sendButton = document.getElementById("aiSend");
-
-  function setBusy(busy) {
-    pending = busy;
-    sendButton.disabled = busy;
-    feed.setAttribute("aria-busy", String(busy));
-  }
-
-  // Accepts the most common response formats
-  function extractReply(data) {
-    if (typeof data === "string") return data;
-    return data?.response
-      ?? data?.reply
-      ?? data?.content
-      ?? data?.message?.content
-      ?? data?.message
-      ?? data?.choices?.[0]?.message?.content
-      ?? "";
-  }
-
-  async function sendToAssistant(question) {
-    history.push({ role: "user", content: question });
-    setBusy(true);
-
-    const reply = appendMessage(copy[language()].thinking, false);
-    reply.classList.add("ai-message--pending");
-
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
-
-    try {
-      const response = await fetch(API_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ history }),
-        signal: controller.signal
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-
-      const isJson = (response.headers.get("content-type") || "").includes("application/json");
-      const data = isJson ? await response.json() : await response.text();
-      const text = String(extractReply(data)).trim();
-      if (!text) throw new Error("Empty reply");
-
-      reply.textContent = text;
-      history.push({ role: "assistant", content: text });
-    } catch (error) {
-      console.error("Assistant error:", error);
-      // Drop the unanswered question so roles keep alternating user/assistant
-      history.pop();
-      reply.textContent = copy[language()].error;
-      reply.classList.add("ai-message--error");
-    } finally {
-      clearTimeout(timer);
-      reply.classList.remove("ai-message--pending");
-      feed.scrollTop = feed.scrollHeight;
-      setBusy(false);
-    }
-  }
+  // TODO: connect to the API, then display the reply with appendMessage(reply, false)
+  async function sendToAssistant(question) {}
 
   function submitQuestion(question) {
     const text = question.trim();
-    if (!text || pending) return;
+    if (!text) return;
     appendMessage(text, true);
     suggestions.hidden = true;
     suggestions.style.display = "none";

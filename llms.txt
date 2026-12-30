@@ -1,69 +1,35 @@
 # Lucachinou (Luca)
 
 > 17-year-old French student learning AI to become an AI Engineer.
-> Builds open-source Machine Learning projects with PyTorch: a RAG-based AI assistant,
-> a Discord spam classifier, a house price regression model, and the Singlecraft
-> Minecraft server dashboard.
-> Main languages: Python, Rust and Java.
+> Trains small models with PyTorch and builds tools around LLMs.
+> Main language: Python.
 
 ## Profile
 
 - **Name**: Luca, known online as **Lucachinou**
 - **Age**: 17 (born in 2009)
-- **Nationality**: French
 - **Role**: studying AI to become an AI Engineer, open-source contributor
-- **Focus**: AI Engineering, Machine Learning, Deep Learning, NLP, RAG, regression,
-  text classification
 - **Languages spoken**: French, English
-- **Website**: https://lucachinou.github.io/ (available in English and French)
+- **Website**: https://lucachinou.github.io/
 
 ## Skills
 
-- **Python** (main language): Machine Learning, Deep Learning, Sentiment Analysis,
-  automation (PyTorch, TensorFlow, SpaCy)
-- **Java**: plugins and mods for Minecraft, back-end
-- **JavaScript**: Discord bots (Node.js) and lightweight web interfaces
-- **Rust**: system tools and performance
+- **Machine learning**: PyTorch, PyTorch Lightning, spaCy, pandas
+- **LLMs and RAG**: Hugging Face Transformers, LangChain, pgvector, Ollama.
+  Has run a first fine-tuning test on Gemma 4 E2B to teach it about newer AI models.
+- **Languages**: Python first, then Rust, Java (Minecraft plugins) and JavaScript (bots, web)
+- **Learning now**: NumPy, scikit-learn, deep learning, mostly on DataCamp
 
 ## Projects
 
-1. [Assistant](https://github.com/Lucachinou/RAG-Assistant) (Beta): source code of the
-   AI assistant integrated into his portfolio, based on RAG (Retrieval-Augmented
-   Generation). Tech: Python, RAG, Machine Learning.
-2. [House Pricing Regression](https://github.com/Lucachinou/House-pricing-regression)
-   (Release): educational regression model built with PyTorch that predicts house
-   prices using only their size. Tech: Python, PyTorch, Machine Learning.
-3. [Spam Classifier](https://github.com/Lucachinou/Spam-Classifier) (Release):
-   PyTorch classification model that detects scam and spam messages, especially on
-   Discord. Tech: Python, PyTorch, Machine Learning, NLP.
-4. [Singlecraft](https://github.com/Lucachinou/Singlecraft) (Beta): open-source web
-   dashboard for managing Minecraft servers: start, stop, restart and view live logs.
-   Tech: Python, Web, Minecraft.
-
-## Portfolio website
-
-- **Sections**: Home, Projects, Skills, About
-- **AI Assistant**: a built-in chat assistant (bottom-right button) answers questions
-  about Luca, his projects and his stack.
-- **Articles**: coming soon.
-- **Languages**: English (default) and French, switchable from the header.
-
-## FAQ
-
-- **Who is Lucachinou?** Luca, a 17-year-old French student learning AI to become an
-  AI Engineer. He works on machine learning with PyTorch, TensorFlow and SpaCy and
-  publishes his projects as open source on GitHub.
-- **What projects has he built?** Assistant (RAG-based AI assistant for his portfolio,
-  beta), House Pricing Regression (educational PyTorch model), Spam Classifier
-  (PyTorch scam detector for Discord messages) and Singlecraft (Minecraft server
-  dashboard, beta).
-- **Which languages does he use?** Python for ML/AI and automation, Java for Minecraft
-  plugins and mods, JavaScript for Discord bots and web interfaces, Rust for system tools.
-
-## Contact
-
-- Email: lucachinou@duck.com
-- Discord server: https://discord.gg/G8q8cGyX42
+- [Sentiment-Analyse](https://github.com/lucachinou/Sentiment-Analyse): small PyTorch model that guesses whether
+  a message is negative, neutral or positive. Can be tried on the website.
+- [Spam-Classifier](https://github.com/lucachinou/Spam-Classifier): small PyTorch model that spots spam in
+  English and French messages. Can be tried on the website.
+- [House-pricing-regression](https://github.com/lucachinou/House-pricing-regression): learning project that estimates
+  a house price from its size, on made-up data. Can be tried on the website.
+- [RAG-Assistant](https://github.com/lucachinou/RAG-Assistant): assistant that searches its documents before
+  answering, built with LangChain and PostgreSQL. In progress.
 
 ## Links
 

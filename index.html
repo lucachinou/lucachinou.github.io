@@ -3,43 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#101010">
-<meta name="color-scheme" content="dark">
-
-<title>Lucachinou</title>
-<meta name="description" content="Lucachinou — AI student to become an AI Engineer, building open-source machine learning projects with PyTorch: RAG assistant, spam classifier, house price regression and Singlecraft.">
-<meta name="keywords" content="Lucachinou, AI student, engineer, AI Engineer, classifier, regression, Machine Learning, ML, PyTorch, RAG, Spam Classifier, House Pricing Regression, Singlecraft, Python">
+<meta name="theme-color" content="#0a1a20">
+<title>Lucachinou, AI student and developer</title>
+<meta name="description" content="Luca (Lucachinou) is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
 <meta name="author" content="Luca (Lucachinou)">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://lucachinou.github.io/">
-
-<link rel="icon" type="image/svg+xml" href="assets/images/Memojis.svg">
-
-<!-- Open Graph (Discord, LinkedIn, WhatsApp…) -->
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Lucachinou">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="fr_FR">
-<meta property="og:title" content="Lucachinou — AI & Machine Learning Student">
-<meta property="og:description" content="Studying AI to become an AI Engineer: ML projects with PyTorch: RAG assistant, Discord spam classifier, house price regression and the Singlecraft Minecraft dashboard.">
+<meta property="og:title" content="Lucachinou, AI student and developer">
+<meta property="og:description" content="Luca (Lucachinou) is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
 <meta property="og:url" content="https://lucachinou.github.io/">
-<meta property="og:image" content="https://lucachinou.github.io/assets/images/og-cover.png">
+<meta property="og:image" content="https://lucachinou.github.io/assets/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Lucachinou — AI Engineer Student">
-
-<!-- X / Twitter -->
+<meta property="og:image:alt" content="A small blue and yellow creature on a rock, facing a desert sunset">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lucachinou — AI & Machine Learning Student">
-<meta name="twitter:description" content="Studying AI to become an AI Engineer: ML projects with PyTorch: RAG assistant, Discord spam classifier, house price regression and the Singlecraft Minecraft dashboard.">
-<meta name="twitter:image" content="https://lucachinou.github.io/assets/images/og-cover.png">
-
 <meta name="google-site-verification" content="jsSScERVs1E4VF_b_JCoEQKKKXF7sIH5IXGDQ6O-h3M">
-
-<link rel="stylesheet" href="assets/styles/index.css">
-<script src="assets/scripts/index.js" defer></script>
-
-<!-- Structured data: helps Google and AI assistants (ChatGPT, Perplexity…) understand who you are -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,15 +30,23 @@
       "name": "Luca",
       "alternateName": "Lucachinou",
       "url": "https://lucachinou.github.io/",
-      "image": "https://lucachinou.github.io/assets/images/Memojis.svg",
+      "image": "https://lucachinou.github.io/assets/images/avatar.png",
       "email": "mailto:lucachinou@duck.com",
-      "jobTitle": "Artificial intelligence student",
-      "description": "French student learning artificial intelligence to become an AI Engineer. He builds open-source machine learning projects with PyTorch, TensorFlow and SpaCy.",
-      "nationality": { "@type": "Country", "name": "France" },
-      "knowsLanguage": ["fr", "en"],
-      "knowsAbout": ["Artificial intelligence", "Machine Learning", "Deep Learning", "NLP", "RAG", "Regression", "Text classification", "PyTorch", "TensorFlow", "SpaCy", "Python", "Java", "JavaScript", "Rust"],
+      "jobTitle": "AI student",
+      "description": "Student in France learning to become an AI engineer. He trains small models with PyTorch and builds tools around LLMs.",
+      "knowsLanguage": [
+        "fr",
+        "en"
+      ],
+      "knowsAbout": [
+        "Machine learning",
+        "PyTorch",
+        "Retrieval-augmented generation",
+        "LangChain",
+        "Python"
+      ],
       "sameAs": [
-        "https://github.com/Lucachinou",
+        "https://github.com/lucachinou",
         "https://www.youtube.com/@lucachinou",
         "https://www.twitch.tv/lucachinou"
       ]
@@ -68,275 +56,673 @@
       "@id": "https://lucachinou.github.io/#website",
       "url": "https://lucachinou.github.io/",
       "name": "Lucachinou",
-      "inLanguage": ["en-US", "fr-FR"],
-      "author": { "@id": "https://lucachinou.github.io/#person" }
+      "inLanguage": [
+        "en",
+        "fr"
+      ],
+      "author": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     },
     {
       "@type": "ProfilePage",
       "@id": "https://lucachinou.github.io/#profile",
       "url": "https://lucachinou.github.io/",
-      "isPartOf": { "@id": "https://lucachinou.github.io/#website" },
-      "mainEntity": { "@id": "https://lucachinou.github.io/#person" },
-      "hasPart": { "@id": "https://lucachinou.github.io/#projects" }
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://lucachinou.github.io/#projects",
-      "name": "Lucachinou's projects",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "item": { "@id": "https://github.com/Lucachinou/Assistant" } },
-        { "@type": "ListItem", "position": 2, "item": { "@id": "https://github.com/Lucachinou/House-pricing-regression" } },
-        { "@type": "ListItem", "position": 3, "item": { "@id": "https://github.com/Lucachinou/Spam-Classifier" } },
-        { "@type": "ListItem", "position": 4, "item": { "@id": "https://github.com/Lucachinou/Singlecraft" } }
-      ]
+      "isPartOf": {
+        "@id": "https://lucachinou.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/Lucachinou/Assistant",
-      "name": "Assistant",
-      "description": "Source code of the AI assistant integrated into Lucachinou's portfolio, based on RAG (Retrieval-Augmented Generation).",
-      "codeRepository": "https://github.com/Lucachinou/RAG-Assistant",
+      "name": "Sentiment-Analyse",
+      "description": "A small PyTorch model that guesses whether a message is negative, neutral or positive.",
+      "codeRepository": "https://github.com/lucachinou/Sentiment-Analyse",
       "programmingLanguage": "Python",
-      "keywords": "Python, RAG, Machine Learning, AI assistant",
-      "creativeWorkStatus": "Beta",
-      "author": { "@id": "https://lucachinou.github.io/#person" }
+      "author": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/Lucachinou/House-pricing-regression",
-      "name": "House Pricing Regression",
-      "description": "Educational regression model built with PyTorch that predicts house prices using only their size.",
-      "codeRepository": "https://github.com/Lucachinou/House-pricing-regression",
+      "name": "RAG-Assistant",
+      "description": "An assistant, in progress, that searches its documents before answering. Built with LangChain and PostgreSQL.",
+      "codeRepository": "https://github.com/lucachinou/RAG-Assistant",
       "programmingLanguage": "Python",
-      "keywords": "Python, PyTorch, Machine Learning, Linear regression",
-      "creativeWorkStatus": "Release",
-      "author": { "@id": "https://lucachinou.github.io/#person" }
+      "author": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/Lucachinou/Spam-Classifier",
-      "name": "Spam Classifier",
-      "description": "PyTorch classification model that detects scam and spam messages, especially on Discord.",
-      "codeRepository": "https://github.com/Lucachinou/Spam-Classifier",
+      "name": "Spam-Classifier",
+      "description": "A small PyTorch model that spots spam in English and French messages.",
+      "codeRepository": "https://github.com/lucachinou/Spam-Classifier",
       "programmingLanguage": "Python",
-      "keywords": "Python, PyTorch, Machine Learning, NLP, Text classification, Discord, Spam detection",
-      "creativeWorkStatus": "Release",
-      "author": { "@id": "https://lucachinou.github.io/#person" }
+      "author": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/Lucachinou/Singlecraft",
-      "name": "Singlecraft",
-      "description": "Open-source web dashboard for managing Minecraft servers: start, stop, restart and view live logs.",
-      "codeRepository": "https://github.com/Lucachinou/Singlecraft",
+      "name": "House-pricing-regression",
+      "description": "A PyTorch learning project that estimates a house price from its size, on made-up data.",
+      "codeRepository": "https://github.com/lucachinou/House-pricing-regression",
       "programmingLanguage": "Python",
-      "keywords": "Python, Web, Minecraft, Server management",
-      "creativeWorkStatus": "Beta",
-      "author": { "@id": "https://lucachinou.github.io/#person" }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://lucachinou.github.io/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Who is Lucachinou?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lucachinou is the username of Luca, a 17-year-old French student learning artificial intelligence to become an AI Engineer. He works on machine learning with PyTorch, TensorFlow and SpaCy, and publishes his projects as open source on GitHub."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What projects has Lucachinou built?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "His projects are: Assistant, a Python RAG-based AI assistant integrated into his portfolio (beta); House Pricing Regression, an educational PyTorch model predicting house prices from size; Spam Classifier, a PyTorch model detecting scam messages, especially on Discord; and Singlecraft, a Python web dashboard for managing Minecraft servers (beta). All are published on GitHub under the Lucachinou account."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which programming languages does Lucachinou use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Python (his main language) for machine learning, AI and automation; Java for Minecraft plugins and mods; JavaScript for Discord bots and web interfaces; and Rust for system tools."
-          }
-        }
-      ]
+      "author": {
+        "@id": "https://lucachinou.github.io/#person"
+      }
     }
   ]
 }
 </script>
+<link rel="icon" type="image/png" href="assets/images/avatar.png">
+<style>
+@font-face{font-family:Gabarito;src:url(assets/fonts/Gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#0a1a20;--fg:#f4ede0;--soft:#93a5a8;--line:#28404a;--tone:#93a5a8;--spring:cubic-bezier(.3,1.5,.5,1)}
+:root[data-tone="0"]{--tone:#4fa3c7}
+:root[data-tone="1"]{--tone:#f4ede0}
+:root[data-tone="2"]{--tone:#ff8a2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.125rem/1.5 Gabarito,ui-rounded,system-ui,sans-serif}
+h1,p{margin:0}
+a{color:inherit}
+.hero{position:relative;overflow:hidden}
+.page{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:48px;min-height:100svh;max-width:1080px;margin:auto;padding:28px clamp(20px,5vw,48px) 32px;pointer-events:none}
+header,h1,.wave-note{pointer-events:auto}
+header{display:flex;align-items:center;gap:12px}
+header img{display:block;width:40px;height:40px;border-radius:50%;transition:rotate .5s var(--spring)}
+header img:hover{rotate:-14deg}
+header b{font-weight:500;margin-right:auto}
+header a{padding:8px 0;color:var(--soft);text-decoration:none;transition:color .2s}
+header a{margin-right:12px}
+header a:hover{color:var(--fg)}
+#lang{padding:7px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);color-scheme:dark;font:inherit;font-size:1rem;cursor:pointer;transition:border-color .2s}
+#lang:hover{border-color:var(--soft)}
+#lang:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+@supports(appearance:base-select){
+#lang,#lang::picker(select){appearance:base-select}
+#lang{display:flex;align-items:center;gap:10px}
+#lang::picker-icon{color:var(--soft);font-size:.65em;transition:rotate .3s}
+#lang:open::picker-icon{rotate:180deg}
+#lang::picker(select){top:calc(anchor(bottom) + 8px);left:auto;right:anchor(right);min-width:170px;padding:6px;border:1px solid var(--line);border-radius:14px;background:#11262e;opacity:0;translate:0 -8px;transition:opacity .2s,translate .3s var(--spring),display .3s allow-discrete,overlay .3s allow-discrete}
+#lang:open::picker(select){opacity:1;translate:0 0}
+@starting-style{#lang:open::picker(select){opacity:0;translate:0 -8px}}
+#lang option{display:flex;justify-content:space-between;padding:9px 12px;border-radius:9px;color:var(--soft);transition:background .15s,color .15s}
+#lang option:hover,#lang option:focus{outline:0;background:#1d3a45;color:var(--fg)}
+#lang option:checked{color:var(--fg)}
+#lang option::checkmark{order:1;color:#ff8a2a}
+}
+h1{width:fit-content;max-width:14em;font-size:clamp(2.125rem,5.6vw,4.25rem);line-height:1.1;font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+.neurons{display:grid;grid-template-columns:repeat(16,1fr);margin-bottom:28px}
+#wave{position:absolute;inset:92px 0 0;width:100%;height:calc(100% - 92px);-webkit-tap-highlight-color:transparent}
+.wave-note{width:fit-content;max-width:44em;color:var(--soft);font-variant-numeric:tabular-nums;text-wrap:pretty}
+h1{transition:opacity .3s}
+.playing h1{opacity:.12;pointer-events:none}
+.playing #wave{touch-action:none}
+.neurons i{aspect-ratio:1;border-radius:50%;background:var(--tone);scale:.14;transition:scale .5s var(--spring),background .5s}
+.project label{display:block;color:var(--soft)}
+.field{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;margin-top:4px;border-bottom:2px solid var(--line);transition:border-color .3s}
+.field:focus-within{border-color:var(--tone)}
+.field input{flex:1 1 14em;min-width:0;padding:10px 0;border:0;outline:0;background:none;color:inherit;font:inherit;font-size:clamp(1.1875rem,2.2vw,1.5rem);caret-color:var(--tone)}
+.field .verdict{padding:10px 0;color:var(--tone);font-weight:500;font-variant-numeric:tabular-nums;transition:color .5s}
+a:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+.more{max-width:1080px;margin:auto;padding:clamp(56px,9vw,120px) clamp(20px,5vw,48px) 48px}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,7vw,88px);align-items:center;margin-bottom:clamp(96px,13vw,176px)}
+h2{margin:0 0 14px;font-size:clamp(1.5rem,3vw,2.125rem);line-height:1.2;font-weight:500;letter-spacing:-.015em}
+.project p{max-width:32em;color:var(--soft)}
+.project p+p{margin-top:12px}
+.link{display:inline-block;margin-top:18px;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:.25em;transition:text-decoration-color .2s}
+.link:hover{text-decoration-color:#ff8a2a}
+.try{padding:4px 0;border:0;background:none;color:var(--soft);font:inherit;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:.25em;cursor:pointer}
+.try:hover{color:var(--fg)}
+.try:focus-visible,#size:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+.tries{display:flex;flex-direction:column;align-items:flex-start;margin-top:12px}
+.prices{display:grid;grid-template-columns:repeat(20,1fr);margin-bottom:20px}
+.prices i{aspect-ratio:1;border-radius:50%;background:var(--line);scale:.25;transition:scale .3s var(--spring),background .3s}
+.prices i.under{background:#4fa3c7;scale:.6}
+.prices i.now{background:#ff8a2a;scale:.92}
+.estimate{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-variant-numeric:tabular-nums}
+.estimate output{color:var(--fg);font-size:clamp(1.5rem,3vw,2.125rem);font-weight:500}
+#size{width:100%;margin:12px 0 0;accent-color:#ff8a2a}
+.docs{display:grid;grid-template-columns:repeat(12,1fr)}
+.docs i{aspect-ratio:1;border-radius:50%;background:var(--line);scale:.3;transition:scale .5s var(--spring),background .5s}
+.docs i.found{background:#ff8a2a;scale:.85}
+.project figure{margin:0}
+.project figcaption{margin-top:14px;color:var(--soft)}
+.skills{margin-bottom:clamp(96px,13vw,176px)}
+.skills dl{margin:28px 0 0}
+.skills dl div{display:grid;grid-template-columns:1fr 1.6fr;gap:2px clamp(24px,5vw,64px);padding:20px 0;border-top:1px solid var(--line)}
+.skills dt{grid-row:span 2;color:var(--soft)}
+.skills dd{margin:0;font-size:clamp(1.1875rem,2.2vw,1.5rem);line-height:1.35}
+.skills .why{color:var(--soft);font-size:1.125rem;line-height:1.5}
+.contact{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:16px 40px}
+.contact .mail{margin:0;font-size:clamp(1.5rem,4vw,2.75rem);font-weight:500;letter-spacing:-.02em}
+.contact nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.contact nav a{color:var(--soft);text-decoration:none;transition:color .2s}
+.contact nav a:hover{color:var(--fg)}
+@media(max-width:640px){.skills dl div{grid-template-columns:minmax(0,1fr)}.skills dt{grid-row:auto}.project{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="assets/scripts/sentiment-model.js" defer></script>
+<script src="assets/scripts/more-models.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="#accueil" aria-label="Lucachinou, home"><span>Lucachinou</span></a>
-  <nav class="nav" aria-label="Main navigation">
-    <a href="#projets">Projects</a>
-    <a href="#competences">Skills</a>
-    <a href="#apropos">About</a>
-  </nav>
-  <div class="header-actions">
-    <div class="dropdown contact-dropdown" data-dropdown>
-      <button class="header-cta dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="contactMenu">
-        <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        <span class="cta-label">Contact</span>
-        <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="dropdown-menu" id="contactMenu" role="menu">
-        <a class="dropdown-item" role="menuitem" href="mailto:lucachinou@duck.com">
-          <span class="item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-          <span><strong>Email</strong><small>lucachinou@duck.com</small></span>
-        </a>
-        <a class="dropdown-item" role="menuitem" href="https://discord.gg/G8q8cGyX42" target="_blank" rel="noopener noreferrer">
-          <span class="item-icon"><img src="assets/images/Discord.svg" alt="" width="18" height="18"></span>
-          <span><strong>Discord</strong><small>Join my server</small></span>
-        </a>
-      </div>
-    </div>
-    <div class="dropdown language-picker" data-dropdown>
-      <button class="dropdown-trigger language-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="languageMenu" aria-label="Choose a language">
-        <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
-        <span id="languageCurrent">EN</span>
-        <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="dropdown-menu dropdown-menu--compact" id="languageMenu" role="menu">
-        <button class="dropdown-item" type="button" role="menuitemradio" data-lang="en" lang="en" aria-checked="true">
-          <span class="lang-code">EN</span> English
-          <svg class="check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>
-        </button>
-        <button class="dropdown-item" type="button" role="menuitemradio" data-lang="fr" lang="fr" aria-checked="false">
-          <span class="lang-code">FR</span> Français
-          <svg class="check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-</header>
-<nav class="side-nav" id="sideNav" aria-label="Quick navigation">
-  <a href="#accueil" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span class="label">Home</span></a>
-  <a href="#projets" aria-label="Projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="label">Projects</span></a>
-  <a href="#competences" aria-label="Skills"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6"/><path d="M16 6l6 6-6 6"/></svg><span class="label">Skills</span></a>
-  <a href="#apropos" aria-label="About"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="label">About</span></a>
-  <span class="sep" aria-hidden="true"></span>
-  <a class="soon" role="link" aria-disabled="true" aria-label="Articles (coming soon)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/></svg><span class="label">Articles <span class="soon-badge">Soon</span></span></a>
-  <a href="mailto:lucachinou@duck.com" aria-label="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="label">Contact</span></a>
-</nav>
-<main>
-<section class="hero" id="accueil">
-  <div class="hero-copy">
-    <h1>Hi, I’m<br><span class="gradient-text">Lucachinou.</span></h1>
-    <p class="intro">Student to become AI Engineer.</p>
-    <div class="actions"><a class="primary-link" href="#projets">View my projects <span aria-hidden="true">→</span></a></div>
-  </div>
-  <div class="hero-art" aria-label="Graphic illustration in yellow and orange">
-    <span class="dot orange" aria-hidden="true"></span><span class="dot green" aria-hidden="true"></span><span class="dot mini-green" aria-hidden="true"></span>
-    <div class="avatar-ring">
-      <div class="ring-orbit" aria-hidden="true"></div>
-      <div class="avatar-disc">
-        <img src="assets/images/Memojis.svg" alt="Lucachinou’s profile picture" width="240" height="240" fetchpriority="high" draggable="false">
-      </div>
-    </div>
-    <span class="dot mini-yellow" aria-hidden="true"></span>
-  </div>
-  <a class="scroll-cue" href="#projets" aria-label="Scroll to projects">
-    <svg viewBox="0 0 16 56" fill="none" aria-hidden="true">
-      <defs><linearGradient id="stemFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b8982" stop-opacity="0"/><stop offset="1" stop-color="#8b8982"/></linearGradient></defs>
-      <path d="M8 2V53" stroke="url(#stemFade)" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M2.5 47.5L8 53l5.5-5.5" stroke="#ffd447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span>Scroll down</span>
-  </a>
-  <div class="corner-spark" aria-hidden="true"></div>
-</section>
-<section class="content-section" id="projets">
-  <div class="section-top reveal"><div><h2>My projects<span class="gradient-text">.</span></h2></div></div>
-  <div class="projects">
-    <article class="project reveal"><div class="project-head"><span class="project-number">01</span><span class="status">Beta</span></div><h3>Assistant</h3><p>The source code of the AI assistant currently on my portfolio.</p><div class="tags"><span>Python</span><span>RAG</span><span>Machine Learning</span></div><a class="project-link" href="https://github.com/lucachinou/RAG-Assistant" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a></article>
-    <article class="project reveal"><div class="project-head"><span class="project-number">02</span><span class="status">Release</span></div><h3>House Pricing Regression</h3><p>A regression model to predict pricing of houses only using size. (Educational purpose)</p><div class="tags"><span>Python</span><span>PyTorch</span><span>Machine Learning</span></div><a class="project-link" href="https://github.com/lucachinou/House-pricing-regression" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a></article>
-    <article class="project reveal"><div class="project-head"><span class="project-number">03</span><span class="status">Release</span></div><h3>Spam Classifier</h3><p>A classifier model to detect scam messages. (Especially from Discord)</p><div class="tags"><span>Python</span><span>PyTorch</span><span>Machine Learning</span></div><a class="project-link" href="https://github.com/lucachinou/Spam-Classifier" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a></article>
-    <article class="project reveal"><div class="project-head"><span class="project-number">04</span><span class="status">Beta</span></div><h3>Singlecraft</h3><p>A web dashboard for managing Minecraft servers: start, stop, restart and view live logs.</p><div class="tags"><span>Python</span><span>Web</span><span>Minecraft</span></div><a class="project-link" href="https://github.com/Lucachinou/Singlecraft" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a></article>
-  </div>
-</section>
-<section class="content-section" id="competences">
-  <div class="section-top reveal"><div><h2>My skills<span class="gradient-text">.</span></h2></div></div>
-  <div class="skills-grid">
-    <article class="project skill-card reveal">
-      <div class="skill-head">
-        <span class="skill-icon"><img src="assets/images/Python.png" alt="" width="24" height="24" draggable="false"></span>
-        <h3>Python</h3>
-      </div>
-      <p>Machine learning, automation, Deep Learning, Sentiment Analysis</p>
-      <div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>SpaCy</span></div>
-    </article>
-    <article class="project skill-card reveal">
-      <div class="skill-head">
-        <span class="skill-icon"><img src="assets/images/Java.png" alt="" width="24" height="24" draggable="false"></span>
-        <h3>Java</h3>
-      </div>
-      <p>Plugins and mods for Minecraft.</p>
-      <div class="tags"><span>Minecraft</span><span>Back-end</span></div>
-    </article>
-    <article class="project skill-card reveal">
-      <div class="skill-head">
-        <span class="skill-icon"><img src="assets/images/JavaScript.png" alt="" width="24" height="24" draggable="false"></span>
-        <h3>JavaScript</h3>
-      </div>
-      <p>Discord bots and lightweight web interfaces.</p>
-      <div class="tags"><span>Node.js</span><span>Web</span></div>
-    </article>
-    <article class="project skill-card reveal">
-      <div class="skill-head">
-        <span class="skill-icon"><img src="https://cdn.simpleicons.org/rust/f5f4f0" alt="" width="24" height="24" draggable="false"></span>
-        <h3>Rust</h3>
-      </div>
-      <p>System tools and performance.</p>
-    </article>
-  </div>
-  <div class="about-strip reveal" id="apropos">
-    <p>I’m Luca, a French student learning AI to become an AI Engineer. I build open-source machine learning projects with PyTorch, TensorFlow and SpaCy, along with server tools and bots — mostly in Python, Rust and Java. I enjoy understanding how things work and turning experiments into real projects.</p>
-    <nav class="about-links" aria-label="My links">
-      <a class="primary-link" href="https://github.com/Lucachinou" target="_blank" rel="noopener noreferrer">My GitHub <span aria-hidden="true">↗</span></a>
-      <a class="about-link" href="https://discord.gg/G8q8cGyX42" target="_blank" rel="noopener noreferrer"><img src="assets/images/Discord.svg" alt="" width="16" height="16">Discord</a>
-      <a class="about-link" href="https://www.youtube.com/@lucachinou" target="_blank" rel="noopener noreferrer"><img src="assets/images/YouTube.svg" alt="" width="16" height="16">YouTube</a>
-      <a class="about-link" href="https://www.twitch.tv/lucachinou" target="_blank" rel="noopener noreferrer"><img src="assets/images/Twitch.svg" alt="" width="16" height="16">Twitch</a>
-    </nav>
-  </div>
-</section>
-</main>
-<footer><span>© <span id="year"></span> Lucachinou</span></footer>
-
-<button class="ai-launcher" id="aiLauncher" type="button"
-  aria-label="Ask a question" aria-haspopup="dialog"
-  aria-controls="aiDialog" title="Ask a question">
-  <span aria-hidden="true">✦</span>
-  <span class="soon-badge" id="aiSoonBadge" aria-hidden="true" hidden>Soon</span>
-</button>
-<p class="ai-toast" id="aiToast" role="status"></p>
-
-<dialog class="ai-dialog" id="aiDialog" aria-labelledby="aiTitle">
-  <header class="ai-header">
-    <h2 class="ai-title" id="aiTitle">Assistant</h2>
-    <button class="ai-close" id="aiClose" type="button" aria-label="Close">
-      <span aria-hidden="true">×</span>
-    </button>
+<div class="hero" id="hero">
+<canvas id="wave" aria-hidden="true"></canvas>
+<div class="page">
+  <header>
+    <img src="assets/images/avatar.png" alt="" width="170" height="170">
+    <b>Lucachinou</b>
+    <a href="https://github.com/lucachinou">GitHub</a>
+    <select id="lang" aria-label="Language"></select>
   </header>
-
-  <div class="ai-feed" id="aiFeed" role="log" aria-live="polite" aria-relevant="additions"></div>
-
-  <div class="ai-suggestions" id="aiSuggestions">
-    <button type="button" data-ai-question="projects">What are you working on?</button>
-    <button type="button" data-ai-question="stack">What's your stack?</button>
+  <h1 id="intro">I’m Luca, a student in France. I train small AI models and build tools around them.</h1>
+  <p class="wave-note" id="wave-note">Each dot is a real connection inside a model I trained. The stronger it is, the bigger the dot. Orange is positive, blue is negative.</p>
+</div>
+</div>
+<main class="more">
+  <article class="project">
+    <div>
+      <h2>Sentiment-Analyse</h2>
+      <p id="sa-text">A small model you can try right here. It reads a message and guesses its tone. I built it with PyTorch and made the dataset myself.</p>
+      <p id="sa-note">It runs entirely in your browser. The dataset is small, so it still gets some sentences wrong, like “I’m not happy with this product”.</p>
+      <a class="link" id="sa-link" href="https://github.com/lucachinou/Sentiment-Analyse">See the code</a>
+    </div>
+    <div>
+  <div class="neurons" id="neurons" aria-hidden="true"></div>
+  <div>
+    <label for="message" id="label">Write something, its 64 neurons react</label>
+    <div class="field">
+      <input id="message" lang="en" maxlength="120" autocomplete="off" spellcheck="false">
+      <p class="verdict" id="verdict"></p>
+    </div>
   </div>
+    </div>
+  </article>
+  <article class="project" id="spam">
+    <div>
+      <h2>Spam-Classifier</h2>
+      <p id="spam-text">Spots spam in messages, in English and in French. It is a small PyTorch network, trained on a dataset I made myself.</p>
+      <p id="spam-note">It only looks at words and pairs of words, so a scam written like a normal message can fool it.</p>
+      <a class="link" id="spam-link" href="https://github.com/lucachinou/Spam-Classifier">See the code</a>
+    </div>
+    <div>
+      <div class="neurons" id="spam-neurons" aria-hidden="true"></div>
+      <label for="spam-message" id="spam-label">Write a message, its 32 neurons react</label>
+      <div class="field">
+        <input id="spam-message" maxlength="120" autocomplete="off" spellcheck="false">
+        <p class="verdict" id="spam-verdict"></p>
+      </div>
+      <div class="tries">
+        <button class="try" type="button" id="spam-try-1">You won a giveaway, connect your wallet</button>
+        <button class="try" type="button" id="spam-try-2">Hey, are we still on for tonight?</button>
+      </div>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h2>House-pricing-regression</h2>
+      <p id="house-text">My first regression, made to experiment with regression models. A small PyTorch network estimates the price of a house from its size alone.</p>
+      <p id="house-note">The prices are made up, so don’t buy a house with it.</p>
+      <a class="link" id="house-link" href="https://github.com/lucachinou/House-pricing-regression">See the code</a>
+    </div>
+    <div>
+      <div class="prices" id="prices" aria-hidden="true"></div>
+      <div class="estimate"><label for="size" id="size-label"></label><output id="price" for="size"></output></div>
+      <input id="size" type="range" min="10" max="200" step="10" value="80">
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h2>RAG-Assistant</h2>
+      <p id="rag-text">An assistant that searches its documents before answering. Built with LangChain and PostgreSQL, it works with any LLM that speaks the OpenAI API.</p>
+      <p id="rag-note">In progress: document import, memory and a chat interface are still to come.</p>
+      <a class="link" id="rag-link" href="https://github.com/lucachinou/RAG-Assistant">See the code</a>
+    </div>
+    <figure>
+      <div class="docs" id="docs" aria-hidden="true"></div>
+      <figcaption id="rag-caption">The idea: for each question, pick out the few passages that matter.</figcaption>
+    </figure>
+  </article>
+  <section class="skills" id="skills">
+    <h2 id="skills-title">Skills</h2>
+    <dl>
+      <div><dt id="skill-ml">Machine learning</dt><dd>PyTorch, PyTorch Lightning, spaCy, pandas</dd><dd class="why" id="skill-ml-why">Training small models, from the dataset to the demo</dd></div>
+      <div><dt id="skill-llm">LLMs and RAG</dt><dd>Hugging Face Transformers, LangChain, pgvector, Ollama</dd><dd class="why" id="skill-llm-why">Connecting models to documents, and a first fine-tuning test on Gemma 4 E2B to teach it about newer AI models</dd></div>
+      <div><dt id="skill-code">Languages</dt><dd>Python, Rust, Java, JavaScript</dd><dd class="why" id="skill-code-why">Python first, the others for tools, Minecraft plugins and bots</dd></div>
+      <div><dt id="skill-learn">Learning now</dt><dd>NumPy, scikit-learn, deep learning</dd><dd class="why" id="skill-learn-why">Mostly on DataCamp, then in my own projects</dd></div>
+    </dl>
+  </section>
+  <footer class="contact">
+    <a class="link mail" href="mailto:lucachinou@duck.com">lucachinou@duck.com</a>
+    <nav aria-label="Links">
+      <a href="https://github.com/lucachinou">GitHub</a>
+      <a href="https://discord.gg/G8q8cGyX42">Discord</a>
+      <a href="https://www.youtube.com/@lucachinou">YouTube</a>
+      <a href="https://www.twitch.tv/lucachinou">Twitch</a>
+    </nav>
+  </footer>
+</main>
+<script type="module">
+const unpack = ({ vocab, scales, layers }) => ({
+  index: new Map(vocab.map((ngram, i) => [ngram, i])),
+  w: layers.map((layer, l) => Float32Array.from(atob(layer), c => ((c.charCodeAt(0) << 24) >> 24) * scales[l]))
+});
+const sentiment = unpack(window.SENTIMENT_MODEL);
+const spam = unpack(window.SPAM_MODEL);
+const { w } = sentiment;
+const linear = (x, weight, bias) => Array.from(bias, (b, r) => x.reduce((s, v, c) => s + v * weight[r * x.length + c], b));
+const relu = x => x.map(v => Math.max(0, v));
 
-  <form class="ai-composer" id="aiForm">
-    <label class="sr-only" for="aiInput" id="aiInputLabel">Your question</label>
-    <input class="ai-input" id="aiInput" type="text" maxlength="1000"
-      placeholder="Ask a question…" autocomplete="off" required>
-    <button class="ai-send" id="aiSend" type="submit" aria-label="Send">
-      <span aria-hidden="true">↑</span>
-    </button>
-  </form>
-</dialog>
+const softmax = out => {
+  const exps = out.map(v => Math.exp(v - Math.max(...out)));
+  return exps.map(v => v / exps.reduce((s, e) => s + e));
+};
+
+function bagOfWords(text, index) {
+  const words = text.toLowerCase().replace(/’/g, "'").split(/\s+/).map(t => t.replace(/[!-\/:-@[-`{-~]/g, "")).filter(Boolean);
+  const x = new Array(index.size).fill(0);
+  words.forEach((t, i) => [t, `${t} ${words[i + 1]}`].forEach(n => { if (index.has(n)) x[index.get(n)] = 1; }));
+  return x.includes(1) ? x : null;
+}
+
+function run(text) {
+  const x = bagOfWords(text, sentiment.index);
+  if (!x) return null;
+  const a = relu(linear(x, w[0], w[1]));
+  const b = relu(linear(a, w[2], w[3]));
+  return { a, b, scores: softmax(linear(b, w[4], w[5])) };
+}
+
+function runSpam(text) {
+  const x = bagOfWords(text, spam.index);
+  if (!x) return null;
+  const a = relu(linear(x, spam.w[0], spam.w[1]));
+  return { a, scores: softmax(linear(a, spam.w[2], spam.w[3])) };
+}
+
+// Mean and standard deviation come from inference.py
+function housePrice(size) {
+  const h = window.HOUSE_MODEL;
+  let x = [(size - 97.2449) / 51.1287];
+  for (const l of [0, 2, 4]) x = relu(linear(x, h[l], h[l + 1]));
+  return linear(x, h[6], h[7])[0] * 166949.4531 + 331408.1562;
+}
+
+const copy = {
+  en: {
+    name: "English",
+    intro: "I’m Luca, a student in France. I train small AI models and build tools around them.",
+    label: "Write something, its 64 neurons react",
+    spam: ["not spam", "spam"],
+    size: "Size",
+    tones: ["negative", "neutral", "positive"],
+    game: { score: "Score", over: "Game over, click to play again", quit: "Click to quit" },
+    "wave-note": "Each dot is a real connection inside a model I trained. The stronger it is, the bigger the dot. Orange is positive, blue is negative.",
+    "sa-text": "A small model you can try right here. It reads a message and guesses its tone. I built it with PyTorch and made the dataset myself.",
+    "sa-note": "It runs entirely in your browser. The dataset is small, so it still gets some sentences wrong, like “I’m not happy with this product”.",
+    "sa-link": "See the code",
+    "spam-text": "Spots spam in messages, in English and in French. It is a small PyTorch network, trained on a dataset I made myself.",
+    "spam-note": "It only looks at words and pairs of words, so a scam written like a normal message can fool it.",
+    "spam-link": "See the code",
+    "spam-label": "Write a message, its 32 neurons react",
+    "spam-try-1": "You won a giveaway, connect your wallet",
+    "spam-try-2": "Hey, are we still on for tonight?",
+    "house-text": "My first regression, made to experiment with regression models. A small PyTorch network estimates the price of a house from its size alone.",
+    "house-note": "The prices are made up, so don’t buy a house with it.",
+    "house-link": "See the code",
+    "skills-title": "Skills",
+    "skill-ml": "Machine learning",
+    "skill-ml-why": "Training small models, from the dataset to the demo",
+    "skill-llm": "LLMs and RAG",
+    "skill-llm-why": "Connecting models to documents, and a first fine-tuning test on Gemma 4 E2B to teach it about newer AI models",
+    "skill-code": "Languages",
+    "skill-code-why": "Python first, the others for tools, Minecraft plugins and bots",
+    "skill-learn": "Learning now",
+    "skill-learn-why": "Mostly on DataCamp, then in my own projects",
+    "rag-text": "An assistant that searches its documents before answering. Built with LangChain and PostgreSQL, it works with any LLM that speaks the OpenAI API.",
+    "rag-note": "In progress: document import, memory and a chat interface are still to come.",
+    "rag-link": "See the code",
+    "rag-caption": "The idea: for each question, pick out the few passages that matter."
+  },
+  fr: {
+    name: "Français",
+    intro: "Moi c’est Luca, étudiant en France. J’entraîne de petits modèles d’IA et je crée des outils autour.",
+    label: "Écris en anglais, ses 64 neurones réagissent",
+    spam: ["pas du spam", "spam"],
+    size: "Surface",
+    tones: ["négatif", "neutre", "positif"],
+    game: { score: "Score", over: "Perdu, clique pour rejouer", quit: "Clique pour quitter" },
+    "wave-note": "Chaque point est une vraie connexion dans un modèle que j’ai entraîné. Plus elle est forte, plus le point est gros. En orange, les positives. En bleu, les négatives.",
+    "sa-text": "Un petit modèle à essayer juste ici. Il lit un message et devine son ton. Je l’ai fait avec PyTorch, et j’ai créé le dataset moi-même.",
+    "sa-note": "Il tourne entièrement dans ton navigateur. Le dataset est petit, donc il se trompe encore sur certaines phrases, comme « I’m not happy with this product ».",
+    "sa-link": "Voir le code",
+    "spam-text": "Il repère le spam dans les messages, en anglais et en français. C’est un petit réseau PyTorch, entraîné sur un dataset que j’ai fait moi-même.",
+    "spam-note": "Il ne regarde que les mots et les paires de mots, donc une arnaque écrite comme un message normal peut le tromper.",
+    "spam-link": "Voir le code",
+    "spam-label": "Écris un message, ses 32 neurones réagissent",
+    "spam-try-1": "clique vite pour gagner nitro gratuit",
+    "spam-try-2": "salut tu fais quoi ce soir",
+    "house-text": "Ma première régression, faite pour expérimenter avec ce type de modèles. Un petit réseau PyTorch estime le prix d’une maison à partir de sa surface.",
+    "house-note": "Les prix sont inventés, donc n’achète pas de maison avec.",
+    "house-link": "Voir le code",
+    "skills-title": "Compétences",
+    "skill-ml": "Machine learning",
+    "skill-ml-why": "Entraîner de petits modèles, du dataset à la démo",
+    "skill-llm": "LLM et RAG",
+    "skill-llm-why": "Relier des modèles à des documents, et un premier test de fine-tuning sur Gemma 4 E2B pour lui apprendre les nouveaux modèles d’IA",
+    "skill-code": "Langages",
+    "skill-code-why": "Python d’abord, les autres pour des outils, des plugins Minecraft et des bots",
+    "skill-learn": "En ce moment",
+    "skill-learn-why": "Surtout sur DataCamp, puis dans mes propres projets",
+    "rag-text": "Un assistant qui cherche dans ses documents avant de répondre. Fait avec LangChain et PostgreSQL, il marche avec n’importe quel LLM compatible avec l’API OpenAI.",
+    "rag-note": "En cours : il reste l’import de documents, la mémoire et une interface de chat.",
+    "rag-link": "Voir le code",
+    "rag-caption": "L’idée : pour chaque question, retrouver les quelques passages utiles."
+  }
+};
+const $ = id => document.getElementById(id);
+const root = document.documentElement;
+const dots = Array.from({ length: 64 }, () => $("neurons").appendChild(document.createElement("i")));
+
+function show() {
+  const result = run($("message").value);
+  const level = layer => layer.map(v => v / (Math.max(...layer) || 1));
+  const levels = result ? [...level(result.a), ...level(result.b)] : new Array(64).fill(0);
+  dots.forEach((dot, i) => { dot.style.scale = 0.14 + 0.8 * Math.sqrt(levels[i]); });
+  if (!result) {
+    delete root.dataset.tone;
+    $("verdict").textContent = "";
+    return;
+  }
+  const best = result.scores.indexOf(Math.max(...result.scores));
+  root.dataset.tone = best;
+  $("verdict").textContent = `${copy[root.lang].tones[best]}, ${Math.round(result.scores[best] * 100)} %`;
+}
+
+const spamDots = Array.from({ length: 32 }, () => $("spam-neurons").appendChild(document.createElement("i")));
+let spamEdited = false;
+
+function showSpam() {
+  const result = runSpam($("spam-message").value);
+  const top = result ? Math.max(...result.a) || 1 : 1;
+  spamDots.forEach((dot, i) => { dot.style.scale = 0.14 + (result ? 0.8 * Math.sqrt(result.a[i] / top) : 0); });
+  const best = result && result.scores[1] > 0.5 ? 1 : 0;
+  $("spam").style.setProperty("--tone", !result ? "#93a5a8" : best ? "#ff8a2a" : "#4fa3c7");
+  $("spam-verdict").textContent = result ? `${copy[root.lang].spam[best]}, ${Math.round(result.scores[best] * 100)} %` : "";
+}
+$("spam-message").addEventListener("input", () => { spamEdited = true; showSpam(); });
+["spam-try-1", "spam-try-2"].forEach(id => $(id).addEventListener("click", () => {
+  spamEdited = true;
+  $("spam-message").value = $(id).textContent;
+  showSpam();
+}));
+
+// One column per 10 m², one row per 75,000
+const priceDots = Array.from({ length: 200 }, () => $("prices").appendChild(document.createElement("i")));
+const heights = Array.from({ length: 20 }, (_, col) => Math.max(1, Math.round(housePrice((col + 1) * 10) / 75000)));
+
+function showHouse() {
+  const size = Number($("size").value);
+  const format = value => value.toLocaleString(root.lang, { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
+  priceDots.forEach((dot, i) => {
+    const col = i % 20, filled = 10 - Math.floor(i / 20) <= heights[col];
+    dot.className = !filled ? "" : col === size / 10 - 1 ? "now" : "under";
+  });
+  $("size-label").textContent = `${copy[root.lang].size} : ${size} m²`.replace(" :", root.lang === "fr" ? " :" : ":");
+  $("price").textContent = format(Math.round(housePrice(size) / 1000) * 1000);
+}
+$("size").addEventListener("input", showHouse);
+
+function setLanguage(lang) {
+  root.lang = lang;
+  for (const [id, text] of Object.entries(copy[lang])) {
+    if (!["tones", "name", "game", "spam", "size"].includes(id)) $(id).textContent = text;
+  }
+  $("lang").value = lang;
+  if (!spamEdited) $("spam-message").value = copy[lang]["spam-try-1"];
+  show();
+  showSpam();
+  showHouse();
+}
+for (const [code, { name }] of Object.entries(copy)) $("lang").add(new Option(name, code));
+$("lang").addEventListener("change", event => {
+  stopGame();
+  setLanguage(event.target.value);
+  try { localStorage.setItem("portfolio-language", event.target.value); } catch {}
+});
+
+// Types three examples once, and stops as soon as the visitor takes over
+const examples = ["The food was cold and the waiter was rude", "I installed this app yesterday, still testing it", "I love this app, it works perfectly"];
+let demo = true;
+const pause = ms => new Promise(done => setTimeout(done, ms));
+$("message").addEventListener("focus", () => {
+  if (demo) $("message").select();
+  demo = false;
+});
+$("message").addEventListener("input", () => { demo = false; show(); });
+
+async function play() {
+  for (const [n, text] of examples.entries()) {
+    for (let i = 1; i <= text.length; i++) {
+      if (!demo) return;
+      $("message").value = text.slice(0, i);
+      show();
+      await pause(55);
+    }
+    if (n === examples.length - 1) return;
+    await pause(1800);
+    if (!demo) return;
+    $("message").value = "";
+    show();
+    await pause(500);
+  }
+}
+
+let saved = null;
+try { saved = localStorage.getItem("portfolio-language"); } catch {}
+setLanguage(Object.hasOwn(copy, saved) ? saved : "en");
+
+const docs = Array.from({ length: 72 }, () => $("docs").appendChild(document.createElement("i")));
+function search() {
+  const found = new Set();
+  while (found.size < 4) found.add(Math.floor(Math.random() * docs.length));
+  docs.forEach((doc, i) => doc.classList.toggle("found", found.has(i)));
+}
+search();
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!still) {
+  let timer;
+  new IntersectionObserver(([entry]) => {
+    clearInterval(timer);
+    if (entry.isIntersecting) timer = setInterval(search, 2400);
+  }).observe($("docs"));
+}
+if (still) {
+  $("message").value = examples[2];
+  show();
+} else {
+  new IntersectionObserver(([entry], observer) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    if (demo) play();
+  }, { threshold: 0.6 }).observe($("message"));
+}
+
+// Hero: every dot is one of the 1024 weights between the two hidden layers of Sentiment-Analyse
+const canvas = $("wave");
+const ctx = canvas.getContext("2d");
+const weights = w[2];
+const strongest = Math.max(...weights.map(Math.abs));
+const orange = "#ff8a2a", blue = "#4fa3c7", dimBlue = "#33718a", quiet = "#28404a", cream = "#f4ede0";
+const pointer = { x: -1e4, y: -1e4 };
+let cols, rows, cell, room;
+const ease = v => {
+  const t = Math.min(1, Math.max(0, v));
+  return t * t * (3 - 2 * t);
+};
+
+function resize() {
+  const width = canvas.clientWidth, height = canvas.clientHeight;
+  cell = Math.max(width <= 640 ? 24 : 32, Math.sqrt(width * height / 1000));
+  cols = Math.floor(width / cell);
+  cell = width / cols;
+  rows = Math.min(Math.floor(height / cell), Math.floor(weights.length / cols));
+  canvas.width = width * devicePixelRatio;
+  canvas.height = height * devicePixelRatio;
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+
+  // Dots shrink away around the text, towards the left and before the projects
+  const box = canvas.getBoundingClientRect();
+  const lines = ["intro", "wave-note"].flatMap(id => {
+    const range = document.createRange();
+    range.selectNodeContents($(id));
+    return [...range.getClientRects()];
+  });
+  room = Array.from({ length: cols * rows }, (_, i) => {
+    const x = box.left + (i % cols + 0.5) * cell, y = box.top + (Math.floor(i / cols) + 0.5) * cell;
+    const gap = Math.min(...lines.map(line => Math.hypot(
+      Math.max(line.left - x, 0, x - line.right), Math.max(line.top - y, 0, y - line.bottom)
+    )));
+    const across = (i % cols + 0.5) / cols, down = (Math.floor(i / cols) + 0.5) / rows;
+    const side = width <= 640 ? 0.8 : ease((across - 0.3) / 0.6);
+    const ends = ease(down / 0.2) * ease((0.92 - down) / 0.5);
+    return ease((gap - cell * 0.45) / (cell * 3)) * side * ends;
+  });
+}
+
+function dot(i, size, color) {
+  if (size < 0.02) return;
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc((i % cols + 0.5) * cell, (Math.floor(i / cols) + 0.5) * cell, size * cell / 2, 0, 7);
+  ctx.fill();
+}
+
+function drawField(time) {
+  const box = canvas.getBoundingClientRect();
+  ctx.clearRect(0, 0, canvas.clientWidth, canvas.clientHeight);
+  for (let i = 0; i < cols * rows; i++) {
+    const col = i % cols, row = Math.floor(i / cols);
+    const swell = (Math.sin(col * 0.32 + row * 0.4 - time / 1100) + Math.sin(col * 0.14 - row * 0.5 + time / 1600) + 2) / 4;
+    const near = Math.hypot(pointer.x - box.left - (col + 0.5) * cell, pointer.y - box.top - (row + 0.5) * cell);
+    const strength = Math.sqrt(Math.abs(weights[i]) / strongest);
+    const size = 0.07 + strength * (0.12 + 0.85 * swell ** 2) + 0.35 * Math.exp(-((near / 80) ** 2));
+    dot(i, Math.min(0.8, size) * room[i], weights[i] > 0 ? orange : dimBlue);
+  }
+}
+
+// Easter egg: click the dots to play snake on them
+let game = null;
+const turns = {
+  ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0],
+  KeyW: [0, -1], KeyS: [0, 1], KeyA: [-1, 0], KeyD: [1, 0]
+};
+
+function drawGame() {
+  ctx.clearRect(0, 0, canvas.clientWidth, canvas.clientHeight);
+  for (let i = 0; i < cols * rows; i++) {
+    const part = game.snake.indexOf(i);
+    const color = i === game.food ? cream : part < 0 ? quiet : game.over ? blue : orange;
+    dot(i, part === 0 ? 0.95 : part > 0 || i === game.food ? 0.78 : 0.14, color);
+  }
+  const text = copy[root.lang].game;
+  $("wave-note").textContent = `${text.score} ${game.snake.length - 3}. ${game.over ? text.over : text.quit}`;
+}
+
+function placeFood() {
+  const free = Array.from({ length: cols * rows }, (_, i) => i).filter(i => !game.snake.includes(i));
+  game.food = free[Math.floor(Math.random() * free.length)];
+}
+
+function stopGame() {
+  if (!game) return;
+  clearInterval(game.timer);
+  clearTimeout(game.timer);
+  game = null;
+  $("hero").classList.remove("playing");
+  $("wave-note").textContent = copy[root.lang]["wave-note"];
+  resize();
+  drawField(still ? 0 : performance.now());
+}
+
+function startGame() {
+  stopGame();
+  const start = Math.floor(rows / 2) * cols + 4;
+  game = { snake: [start, start - 1, start - 2], turn: [1, 0], queue: [], over: false };
+  placeFood();
+  $("hero").classList.add("playing");
+  game.timer = setInterval(stepGame, 105);
+  drawGame();
+}
+
+function stepGame() {
+  const { snake } = game;
+  game.turn = game.queue.shift() || game.turn;
+  const col = (snake[0] % cols + game.turn[0] + cols) % cols;
+  const row = (Math.floor(snake[0] / cols) + game.turn[1] + rows) % rows;
+  const head = row * cols + col;
+  const eats = head === game.food;
+  if (!eats) snake.pop();
+  if (snake.includes(head)) {
+    clearInterval(game.timer);
+    game.over = true;
+    game.timer = setTimeout(stopGame, 4000);
+  }
+  snake.unshift(head);
+  if (eats) placeFood();
+  drawGame();
+}
+
+function steer(turn) {
+  const last = game.queue.at(-1) || game.turn;
+  if (turn[0] * last[0] + turn[1] * last[1] === 0 && game.queue.length < 3) game.queue.push(turn);
+}
+
+canvas.addEventListener("click", () => { if (game && !game.over) stopGame(); else startGame(); });
+addEventListener("keydown", event => {
+  if (!game || event.target.matches("input, select")) return;
+  if (event.key === "Escape") stopGame();
+  else if (turns[event.code] && !game.over && !event.ctrlKey && !event.metaKey) {
+    event.preventDefault();
+    steer(turns[event.code]);
+  }
+});
+let swipe = null;
+canvas.addEventListener("pointerdown", event => { swipe = [event.clientX, event.clientY]; });
+canvas.addEventListener("pointermove", event => {
+  if (!game || game.over || !swipe || event.pointerType === "mouse") return;
+  const x = event.clientX - swipe[0], y = event.clientY - swipe[1];
+  if (Math.hypot(x, y) < 24) return;
+  steer(Math.abs(x) > Math.abs(y) ? [Math.sign(x), 0] : [0, Math.sign(y)]);
+  swipe = [event.clientX, event.clientY];
+});
+document.addEventListener("visibilitychange", stopGame);
+new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) stopGame(); }).observe(canvas);
+
+const watcher = new ResizeObserver(entries => {
+  if (game && !entries.some(entry => entry.target === canvas)) return;
+  stopGame();
+  resize();
+  drawField(still ? 0 : performance.now());
+});
+watcher.observe(canvas);
+watcher.observe($("intro"));
+resize();
+drawField(0);
+if (!still) {
+  addEventListener("pointermove", event => { pointer.x = event.clientX; pointer.y = event.clientY; });
+  let frame;
+  const loop = time => { if (!game) drawField(time); frame = requestAnimationFrame(loop); };
+  new IntersectionObserver(([entry]) => {
+    cancelAnimationFrame(frame);
+    if (entry.isIntersecting) frame = requestAnimationFrame(loop);
+  }).observe(canvas);
+}
+</script>
 </body>
 </html>
