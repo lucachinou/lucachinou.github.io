@@ -325,7 +325,7 @@
 
         document.getElementById('year').textContent = String(new Date().getFullYear());
 
-        const birth = new Date('2009-06-03');
+        const birth = new Date(2009, 5, 1);
         const now = new Date();
         let age = now.getFullYear() - birth.getFullYear();
         const m = now.getMonth() - birth.getMonth();

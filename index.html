@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a1a20">
 <title>Lucachinou, AI student and developer</title>
-<meta name="description" content="Luca (Lucachinou) is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
+<meta name="description" content="Luca (Lucachinou), born in 2009, is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
 <meta name="author" content="Luca (Lucachinou)">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://lucachinou.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Lucachinou">
 <meta property="og:title" content="Lucachinou, AI student and developer">
-<meta property="og:description" content="Luca (Lucachinou) is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
+<meta property="og:description" content="Luca (Lucachinou), born in 2009, is a student in France who trains small AI models with PyTorch and builds tools around them. Try one of his models in your browser.">
 <meta property="og:url" content="https://lucachinou.github.io/">
 <meta property="og:image" content="https://lucachinou.github.io/assets/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -29,6 +29,7 @@
       "@id": "https://lucachinou.github.io/#person",
       "name": "Luca",
       "alternateName": "Lucachinou",
+      "birthDate": "2009-06",
       "url": "https://lucachinou.github.io/",
       "image": "https://lucachinou.github.io/assets/images/avatar.png",
       "email": "mailto:lucachinou@duck.com",
@@ -204,6 +205,8 @@ h2{margin:0 0 14px;font-size:clamp(1.5rem,3vw,2.125rem);line-height:1.2;font-wei
 .contact nav a{color:var(--soft);text-decoration:none;transition:color .2s}
 .contact nav a:hover{color:var(--fg)}
 @media(max-width:640px){.skills dl div{grid-template-columns:minmax(0,1fr)}.skills dt{grid-row:auto}.project{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){header{gap:8px}header a{margin-right:4px}#lang{padding:7px 9px}}
+@media(max-width:350px){header a{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script src="assets/scripts/sentiment-model.js" defer></script>
@@ -352,10 +355,14 @@ function housePrice(size) {
   return linear(x, h[6], h[7])[0] * 166949.4531 + 331408.1562;
 }
 
+// Born in June 2009: the age changes on 1 June
+const ageOn = today => today.getFullYear() - 2009 - (today.getMonth() >= 5 ? 0 : 1);
+const age = ageOn(new Date());
+
 const copy = {
   en: {
     name: "English",
-    intro: "I’m Luca, a student in France. I train small AI models and build tools around them.",
+    intro: `I’m Luca, ${age}, a student in France. I train small AI models and build tools around them.`,
     label: "Write something, its 64 neurons react",
     spam: ["not spam", "spam"],
     size: "Size",
@@ -390,7 +397,7 @@ const copy = {
   },
   fr: {
     name: "Français",
-    intro: "Moi c’est Luca, étudiant en France. J’entraîne de petits modèles d’IA et je crée des outils autour.",
+    intro: `Moi c’est Luca, ${age} ans, étudiant en France. J’entraîne de petits modèles d’IA et je crée des outils autour.`,
     label: "Écris en anglais, ses 64 neurones réagissent",
     spam: ["pas du spam", "spam"],
     size: "Surface",
@@ -712,6 +719,11 @@ const watcher = new ResizeObserver(entries => {
 });
 watcher.observe(canvas);
 watcher.observe($("intro"));
+document.fonts.ready.then(() => {
+  if (game) return;
+  resize();
+  drawField(still ? 0 : performance.now());
+});
 resize();
 drawField(0);
 if (!still) {

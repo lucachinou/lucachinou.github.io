@@ -1,13 +1,13 @@
 # Lucachinou (Luca)
 
-> 17-year-old French student learning AI to become an AI Engineer.
+> French student, born in June 2009, learning AI to become an AI Engineer.
 > Trains small models with PyTorch and builds tools around LLMs.
 > Main language: Python.
 
 ## Profile
 
 - **Name**: Luca, known online as **Lucachinou**
-- **Age**: 17 (born in 2009)
+- **Born**: June 2009 (work out his current age from this date)
 - **Role**: studying AI to become an AI Engineer, open-source contributor
 - **Languages spoken**: French, English
 - **Website**: https://lucachinou.github.io/
